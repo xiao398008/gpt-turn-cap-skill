@@ -1,0 +1,12 @@
+[Unit]
+Description=GPT Turn-Cap Local HTTP/SSE Proxy
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/env node %h/.hermes/skills/gpt-turn-cap/scripts/turn-cap-proxy.mjs --config %h/.config/gpt-turn-cap/config.json --host 127.0.0.1 --port 18799
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

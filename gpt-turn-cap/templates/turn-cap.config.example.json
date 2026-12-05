@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "upstream": "https://your-upstream.example.com/v1",
+  "allowedOrigins": [
+    "https://your-upstream.example.com"
+  ],
+  "modelPattern": "(?:^|\\/)gpt(?:$|[-\\d.])",
+  "highWater": 88,
+  "chunkSize": 44,
+  "minTailCounted": 8,
+  "maxDigestChars": 8000
+}
